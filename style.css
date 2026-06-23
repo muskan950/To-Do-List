@@ -1,0 +1,219 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #c364fa;
+    height: 100vh;
+}
+
+.add_content{
+    height: 50vh;
+    width: 30%;
+    background-color: brown;
+}
+
+.add{
+   height: 15%;
+  width: 40%;
+  background-color: white;
+  margin-top: 8%;
+  margin-left: 6%;
+  border-radius: 3%;
+}
+input{
+   border: 0.6px solid black;
+  margin-left: 6%;
+  height: 32px;
+  width: 57%;
+  margin-top: 9%;
+  padding-left: 10px;
+  font-size: 16px;
+  margin-bottom: 8%;
+}
+button{
+    height: 36px;
+  width: 74px;
+  background-color: #c364fa;
+  border: none;
+  border-radius: 5px;
+  margin-left: 29px;
+  font-size: 18px;
+  color: white;
+}
+h1{
+    color: white;
+  font-size: 11vh;
+  margin-left: 5%;
+  margin-top: 10%;
+}
+.list_content{
+  width: 40%;
+  background-color: white;
+  margin-left:20px;
+  border-radius: 9px;
+  visibility: hidden;
+}
+.p{
+    font-size: 26px;
+  margin-left: 21px;
+  margin-bottom: 5px;
+  color: #383434;
+}
+.del_btn{
+    height: 35px;
+  width: 35px;
+  color: white;
+  margin-right: 30px;
+  margin-bottom: 2px;
+  margin-top: 5px;
+}
+.complete_btn {
+  height: 32px;
+  width: 23%;
+  color: white;
+  margin-right: -38%;
+  margin-bottom: 2px;
+  margin-top: 5px;
+}
+hr{
+    border: none;
+    height: 1px;
+    background-color: lightgray;
+}
+.task{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.total_task,
+.completed_task {
+    color: white;
+    display: inline-block;
+    width: 20%;
+  font-size: 3vh;
+  height: 15px;
+  
+  margin: 3% 7% 2% 5%;
+}
+.completed {
+    text-decoration: line-through;
+    text-decoration-color: rgb(222, 68, 68); 
+    text-decoration-thickness: 3px;
+}
+.div{
+  display: flex;
+}
+.calender{
+background-color: white;
+  width: 37%;
+  margin-left: -1%;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  height: 66%;
+  margin-right: 6%;
+}
+.fc{
+    font-size: 12px;
+}
+.fc .fc-daygrid-day-frame{
+    min-height: 30px;   
+    padding: 2px;
+}
+.content{
+    display:flex;
+    gap:11%;
+    align-items:flex-start;
+}
+.task-dot{
+    width:11px;
+    height:11px;
+    margin-left: 14%;
+    background:rgb(207, 23, 53);
+    border-radius:50%;
+    display:inline-block;
+    cursor:pointer;
+}
+@media (max-width:640px) {
+  .div{
+    order: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 1%;
+    justify-content: center;
+    width: 85%;
+    height: 7%;
+  }
+  h1{
+    order: 1;
+    font-size: 3.3rem;
+    margin-left: 7%;
+    margin-top:40%;
+  }
+  .add{
+    order:  2;
+    display: flex;
+    gap: 1%;
+    justify-content: center;
+    height: 14vh;
+    width: 95%;
+  }
+  input{
+    width: 74%;
+    font-size: 80%;
+    border: 1px solid black;
+  }
+  .add_btn{
+    width: 19%;
+    border-radius: 4%;
+    margin-right: 5%;
+    margin-top: 8%;
+  }
+  .records{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  .total_task{
+    font-size: 4vh;
+    margin-top: 38%;
+    margin-right: 68%;
+  }
+  .completed_task{
+    font-size: 4vh;
+    margin-top: -5%;
+    margin-right: -20%;
+  }
+  .content{
+    margin-top: 20%;
+  }
+  .calender{
+    visibility: hidden;
+  }
+  .list_content{
+    margin-top:10px;
+  }
+  .task{
+    width: 86vw;
+    background-color: white;
+    border-radius: 5px;
+  }
+  .p{
+    font-size: 3vh;
+  }
+  .complete_btn{
+    width: 33%;
+    height: 34px;
+    margin-left: -15%;
+    margin-bottom: 2%;
+  }
+  .del_btn{
+    width: 14%;
+    margin: 0 7px 0 15%;
+    height: 34px;
+  }
+ 
+}
